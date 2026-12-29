@@ -16,6 +16,11 @@ It can help identify exposed documents, login pages, directory listings, configu
 | `inurl:` | Searches for words in URLs | `inurl:login` |
 | `intext:` | Searches for words in page content | `intext:"confidential"` |
 | `cache:` | Historical cached-page operator, now generally unavailable | `cache:example.com` |
+| `link:` | Finds pages that link to a specific webpage | `link:example.com` |
+| `related:` | Finds websites related to a specific webpage | `related:example.com` |
+| `info:` | Provides a summary of information about a webpage | `info:example.com` |
+| `define:` | Provides definitions of a word or phrase | `define:phishing` |
+| `numrange:` | Searches for numbers within a specific range | `site:example.com numrange:1000-2000` |
 | `OR` | Searches for either term | `admin OR login` |
 | `-` | Excludes a term | `site:example.com -www` |
 | `""` | Searches for an exact phrase | `"password reset"` |
